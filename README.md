@@ -93,24 +93,6 @@ This makes it possible to reuse the trained models without retraining them every
 
 ---
 
-## 📂 Project Structure
-
-```text
-.
-├── data/
-│   └── dataset
-├── notebooks/
-│   └── analysis.ipynb
-├── models/
-│   ├── model.pkl
-│   └── preprocessing.pkl
-├── app/
-│   └── application files
-├── requirements.txt
-└── README.md
-```
-
----
 
 ## 🎯 Objectives
 
