@@ -114,10 +114,5 @@ The different machine learning models are compared to determine which approach p
 
 The final selected model is then integrated into the application for making predictions on new observations.
 
----
-
-## 👤 Author
-
-**[Your Name]**
 
 Feel free to explore the project and its different components.
